@@ -69,7 +69,7 @@ export function SuccessPage({ discount, onRetake }: SuccessPageProps) {
 
           {/* Buttons */}
           <div className="space-y-3">
-            <a href="https://google.com" target="_blank" rel="noopener noreferrer" className="block">
+            <a href="https://loja.casasperini.shop/" target="_blank" rel="noopener noreferrer" className="block">
               <Button className="w-full bg-[#F5B800] hover:bg-[#E5A800] text-foreground font-bold text-lg py-6 rounded-2xl shadow-lg transition-all">
                 Resgatar Desconto
               </Button>
